@@ -1,0 +1,1730 @@
+{
+  "heading": "Subtraction of one digit Number from 10",
+  "topics": [
+    {
+      "heading": "Subtraction of one digit Number from 10",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Sophie checked the apples on the shelf before and after customers bought some. Subtract the amounts to find how many apples are left.",
+          "inputBox": {
+            "row2": [
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              }
+            ],
+            "row5": [
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "8",
+            "3",
+            "2",
+            "0"
+          ]
+        },
+
+
+        {
+          "questionNo": 2,
+          "question": "Sophie noted the change in the number of oranges after a busy morning of sales. Subtract to find the remaining oranges.",
+          "inputBox": {
+            "row2": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              }
+            ],
+            "row5": [
+             {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "2",
+            "3",
+            "4",
+            "4"
+          ]
+        },
+
+
+        {
+          "questionNo": 3,
+          "question": "The boxes of cereal were counted at the start and end of the day. Subtract to find out how many boxes remain.",
+          "inputBox": {
+            "row2": [
+               {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "1",
+            "7",
+            "7",
+            "7"
+          ]
+        },
+
+
+        {
+          "questionNo": 4,
+          "question": "Sophie recorded how many snack packets were sold during the afternoon rush. Subtract to find how many packets are left on the shelves.",
+          "inputBox": {
+            "row2": [
+             {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "0",
+            "3",
+            "4",
+            "3"
+          ]
+        },
+
+
+        {
+          "questionNo": 5,
+          "question": "Sophie tracked the cartons of juice before and after the customers purchased some. Subtract to find the remaining cartons.",
+          "inputBox": {
+            "row2": [
+               {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "0",
+            "0",
+            "4",
+            "3"
+          ]
+        },
+        {
+          "questionNo": 6,
+          "question": "The water bottles on the shelves were counted before and after a busy sale period. Subtract to find the number of bottles left.",
+          "inputBox": {
+            "row2": [
+               {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "6",
+            "3",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "questionNo": 7,
+          "question": "The bakery section’s bread loaves were tallied before and after customers made purchases. Subtract to find how many loaves remain.",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              }
+            ],
+            "row5": [
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "6",
+            "9",
+            "11",
+            "14",
+            "3",
+            "2",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "questionNo": 8,
+          "question": "Sophie tracked the cookie packs on display and after sales. Subtract to find the remaining packs.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "7",
+            "9",
+            "9",
+            "10",
+            "5",
+            "0",
+            "0",
+            "9"
+          ]
+        },
+        {
+          "questionNo": 9,
+          "question": "Sophie tracked the cookie packs on display and after sales. Subtract to find the remaining packs.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "3",
+            "12",
+            "12",
+            "3",
+            "0",
+            "8",
+            "7"
+          ]
+        },
+        {
+          "questionNo": 10,
+          "question": "The jars of jam were counted in the morning and after customers bought some. Subtract to find out how many jars are left.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "2",
+            "10",
+            "12",
+            "5",
+            "0",
+            "7",
+            "6"
+          ]
+        },
+        {
+          "questionNo": 11,
+          "question": "The soda bottles on the shelves were counted before and after a sale. Subtract to find how many bottles remain.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "8",
+            "15",
+            "11",
+            "18",
+            "5",
+            "0",
+            "7",
+            "6"
+          ]
+        },
+        {
+          "questionNo": 12,
+          "question": "The milk cartons were tracked throughout the day. Subtract to find how many cartons are left after sales.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": null,
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              },
+              {
+                "operand": "6",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "4",
+            "11",
+            "14",
+            "1",
+            "5",
+            "5",
+            "3"
+          ]
+        },
+        {
+          "questionNo": 13,
+          "question": "Sophie noted the packets of rice available before and after customers bought some. Subtract to find the remaining packets.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": null,
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "3",
+            "17",
+            "17",
+            "1",
+            "9",
+            "8",
+            "0"
+          ]
+        },
+        {
+          "questionNo": 14,
+          "question": "The cans of soup were counted at the start and end of the sale period. Subtract to find how many cans remain.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": null,
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              },
+              {
+                "operand": "7",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              }
+            ],
+            "row4": [
+
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "4",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "7",
+            "9",
+            "17",
+            "3",
+            "9",
+            "8",
+            "2"
+          ]
+        },
+        {
+          "questionNo": 15,
+          "question": "Sophie tracked the total number of soda bottles and the number sold. Subtract to find how many are left on the shelves.",
+          "inputBox": {
+            "row1": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": null,
+                "operator": ""
+              }
+            ],
+            "row2": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "Thousands",
+                "operator": ""
+              },
+              {
+                "operand": "Hundreds",
+                "operator": ""
+              },
+              {
+                "operand": "Tens",
+                "operator": ""
+              },
+              {
+                "operand": "Ones",
+                "operator": ""
+              }
+            ],
+            "row3": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "8",
+                "operator": ""
+              },
+              {
+                "operand": "1",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "3",
+                "operator": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "-",
+                "operator": ""
+              },
+              {
+                "operand": "2",
+                "operator": ""
+              },
+              {
+                "operand": "9",
+                "operator": ""
+              },
+              {
+                "operand": "5",
+                "operator": ""
+              },
+              {
+                "operand": "0",
+                "operator": ""
+              }
+            ],
+            "row5": [
+                {
+                "operand": null,
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              },
+              {
+                "operand": "",
+                "operator": ""
+              }
+            ]
+          },
+          "answer": [
+            "7",
+            "11",
+            "5",
+            "2",
+            "4",
+            "3"
+          ]
+        }
+      ]
+    }
+  ]
+}
